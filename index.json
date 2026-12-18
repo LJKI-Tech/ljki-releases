@@ -48,11 +48,11 @@
       "name": "Team Admin",
       "stable": {
         "minBase": "1.0.0",
-        "notes": "Release 1.0.0 (approved)",
-        "published": "2026-12-18T03:12:23Z",
-        "sha256": "2cdcd71c279cf4657054a1fd15e9454e7847ea667c349686581835f536829ee7",
-        "sig": "xWVbifg70BCGxYFtRPL4n9VFJnKG7wq81D44mn1FIa+DNXWjWKr17FcqpL2N2gJXIZ9j34tDPRB66shkOtoSDA==",
-        "size": 15192944,
+        "notes": "Release the new build as 1.0.0, replacing the published 1.0.0 (approved)",
+        "published": "2026-12-18T17:05:01Z",
+        "sha256": "61f4e942ca373d566bd97c65694f7561adc3e28fb7ada9a7ccdf191e1e9c650e",
+        "sig": "8yAdGnnScmUK8sBhXlZRG2kFH+OogO50Gac5PDClzeUp36I0EaE++rC5Glk7qyIdS0u6gYn7u6e0otgKD2kxCg==",
+        "size": 15190599,
         "url": "https://github.com/LJKITemp/ljki-releases/releases/download/team-admin-v1.0.0/team-admin-1.0.0.zip",
         "version": "1.0.0"
       }
