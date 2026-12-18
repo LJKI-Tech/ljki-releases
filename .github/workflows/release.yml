@@ -20,6 +20,10 @@ on:
         description: "base or module"
         type: string
         required: true
+      replace:
+        description: "Rebuild and replace a version that's already published (installed copies of it won't update)"
+        type: boolean
+        default: false
     secrets:
       LJKI_SIGNING_KEY:
         required: true
@@ -81,8 +85,13 @@ jobs:
           GH_TOKEN: ${{ secrets.LJKI_BOT_TOKEN }}
         run: |
           if gh release view "${{ steps.ver.outputs.tag }}" --repo LJKITemp/ljki-releases >/dev/null 2>&1; then
-            echo "${{ steps.ver.outputs.tag }} is already published. Bump the version to release."
-            echo "published=true" >> "$GITHUB_OUTPUT"
+            if [ "${{ inputs.replace }}" = "true" ]; then
+              echo "${{ steps.ver.outputs.tag }} is published; it will be replaced by this build."
+              echo "replace=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "${{ steps.ver.outputs.tag }} is already published. Bump the version to release."
+              echo "published=true" >> "$GITHUB_OUTPUT"
+            fi
           fi
 
       - name: Test
@@ -131,6 +140,9 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.LJKI_BOT_TOKEN }}
         run: |
+          if [ "${{ steps.check.outputs.replace }}" = "true" ]; then
+            gh release delete "${{ steps.ver.outputs.tag }}" --repo LJKITemp/ljki-releases --yes --cleanup-tag
+          fi
           PRE=""; case "${{ steps.ver.outputs.version }}" in *-*) PRE="--prerelease";; esac
           gh release create "${{ steps.ver.outputs.tag }}" "${{ steps.pkg.outputs.file }}" \
             --repo LJKITemp/ljki-releases $PRE \
