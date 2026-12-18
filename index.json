@@ -1,5 +1,16 @@
 {
-  "base": {},
+  "base": {
+    "stable": {
+      "minBase": "",
+      "notes": "Release 1.0.0 (approved)",
+      "published": "2026-12-18T03:10:37Z",
+      "sha256": "cfaea36e73f0cc5a55529b06b62bf05e0b17bd81c2f2d6f5693eb5b3bb0d125a",
+      "sig": "4dgbkdB6YB0CWcmAlh5WNDNreAXXLbf95hTEjqH1wSplI1yrqDAAZx1HqZtuxqytsCL+1gEFAhqDmXZqIpC1Bw==",
+      "size": 93562615,
+      "url": "https://github.com/LJKITemp/ljki-releases/releases/download/base-v1.0.0/LJKI-Suite-Setup-1.0.0.exe",
+      "version": "1.0.0"
+    }
+  },
   "modules": {
     "budget": {
       "description": "Case Budgets and Budget Stats: NRE budgets, alerts, forecasts and OPDS deadlines.",
