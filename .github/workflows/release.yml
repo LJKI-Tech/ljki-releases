@@ -1,7 +1,8 @@
 # Reusable release workflow for every LJKI Suite repo.
 #
-# Called from ljki-suite and each ljki-module-* repo when a tag like v2.1.0
-# (stable) or v2.1.0-beta.1 (beta) is pushed. It tests, builds the Windows
+# Called from ljki-suite and each ljki-module-* repo on every push to main (and
+# on version tags). If the version in Cargo.toml / manifest.json isn't published
+# yet, it is released: 2.1.0 to stable, 2.1.0-beta.1 to Beta Testers only. It tests, builds the Windows
 # program, packages it (module zip, or the base installer), signs it, uploads
 # it here as a release asset and records it in index.json, which every
 # installed LJKI Suite reads to find updates.
@@ -50,7 +51,7 @@ jobs:
       - name: Version must match the tag
         id: ver
         run: |
-          TAG="${GITHUB_REF_NAME#v}"
+          TAG=""; case "$GITHUB_REF" in refs/tags/v*) TAG="${GITHUB_REF_NAME#v}";; esac
           if [ "${{ inputs.kind }}" = "module" ]; then
             V=$(python3 -c "import json;print(json.load(open('manifest.json'))['version'])")
             ID=$(python3 -c "import json;print(json.load(open('manifest.json'))['id'])")
@@ -62,25 +63,41 @@ jobs:
             V=$(grep -m1 '^version' Cargo.toml | sed 's/.*"\(.*\)"/\1/'); ID=base; NAME="LJKI Suite"; DESC=""; MINBASE=""; EXP=""
           fi
           C=$(grep -m1 '^version' Cargo.toml | sed 's/.*"\(.*\)"/\1/')
-          if [ "$TAG" != "$V" ] || [ "$TAG" != "$C" ]; then
-            echo "::error::Tag v$TAG doesn't match the version (manifest.json $V, Cargo.toml $C)"; exit 1
+          if [ "$V" != "$C" ]; then
+            echo "::error::manifest.json says $V but Cargo.toml says $C"; exit 1
+          fi
+          if [ -n "$TAG" ] && [ "$TAG" != "$V" ]; then
+            echo "::error::Tag v$TAG doesn't match the version $V"; exit 1
           fi
           {
             echo "version=$V"; echo "id=$ID"; echo "name=$NAME"; echo "desc=$DESC"; echo "minbase=$MINBASE"; echo "exp=$EXP"
             echo "tag=$ID-v$V"
           } >> "$GITHUB_OUTPUT"
 
+      - name: Already published?
+        id: check
+        env:
+          GH_TOKEN: ${{ secrets.LJKI_BOT_TOKEN }}
+        run: |
+          if gh release view "${{ steps.ver.outputs.tag }}" --repo LJKITemp/ljki-releases >/dev/null 2>&1; then
+            echo "${{ steps.ver.outputs.tag }} is already published. Bump the version to release."
+            echo "published=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Test
+        if: steps.check.outputs.published != 'true'
         run: |
           if [ "${{ inputs.kind }}" = "base" ]; then cargo test --release --no-default-features; else cargo test --release; fi
 
       - name: Build for Windows
+        if: steps.check.outputs.published != 'true'
         env:
           LJK_GOOGLE_CLIENT_SECRET: ${{ secrets.LJK_GOOGLE_CLIENT_SECRET }}
           LJKI_REQUIRE_SECRET: ${{ inputs.kind == 'base' && '1' || '' }}
         run: cargo build --release --target $TARGET
 
       - name: Get the release tools
+        if: steps.check.outputs.published != 'true'
         uses: actions/checkout@v4
         with:
           repository: LJKITemp/ljki-releases
@@ -88,6 +105,7 @@ jobs:
           path: _releases
 
       - name: Package
+        if: steps.check.outputs.published != 'true'
         id: pkg
         run: |
           mkdir -p _out
@@ -108,6 +126,7 @@ jobs:
           echo "file=$F" >> "$GITHUB_OUTPUT"
 
       - name: Upload to ljki-releases
+        if: steps.check.outputs.published != 'true'
         env:
           GH_TOKEN: ${{ secrets.LJKI_BOT_TOKEN }}
         run: |
@@ -118,6 +137,7 @@ jobs:
             --notes "Built from ${GITHUB_REPOSITORY} at ${GITHUB_SHA::7}."
 
       - name: Record in index.json
+        if: steps.check.outputs.published != 'true'
         env:
           LJKI_SIGNING_KEY: ${{ secrets.LJKI_SIGNING_KEY }}
         run: |
