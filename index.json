@@ -15,6 +15,21 @@
         "url": "https://github.com/LJKITemp/ljki-releases/releases/download/budget-v1.0.0/budget-1.0.0.zip",
         "version": "1.0.0"
       }
+    },
+    "case-admin": {
+      "description": "New Cases: intake and new case assignment emails.",
+      "experimental": false,
+      "name": "Case Admin",
+      "stable": {
+        "minBase": "1.0.0",
+        "notes": "Release 1.0.0 (approved)",
+        "published": "2026-12-18T03:08:46Z",
+        "sha256": "a66f03181b1e87c17f820f1ad94360277a4b385ffb3456d661a778a50172ece9",
+        "sig": "3BZH82SIxODOfPkPt0wawcvSuQMJLdTZfLmFblVCzyKM2HMRY+DGz7s7FiysvZzjpq6jz991HhOUffaX2G7JCQ==",
+        "size": 15003726,
+        "url": "https://github.com/LJKITemp/ljki-releases/releases/download/case-admin-v1.0.0/case-admin-1.0.0.zip",
+        "version": "1.0.0"
+      }
     }
   }
 }
