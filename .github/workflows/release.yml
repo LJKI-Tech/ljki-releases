@@ -1,0 +1,140 @@
+# Reusable release workflow for every LJKI Suite repo.
+#
+# Called from ljki-suite and each ljki-module-* repo when a tag like v2.1.0
+# (stable) or v2.1.0-beta.1 (beta) is pushed. It tests, builds the Windows
+# program, packages it (module zip, or the base installer), signs it, uploads
+# it here as a release asset and records it in index.json, which every
+# installed LJKI Suite reads to find updates.
+#
+# Secrets the calling repo passes (set them once as organization secrets):
+#   LJKI_SIGNING_KEY          base64 Ed25519 private key; its public half is built into the base
+#   LJKI_BOT_TOKEN            token that can read ljki-sdk and write to ljki-releases
+#   LJK_GOOGLE_CLIENT_SECRET  Google OAuth client secret (base only); never committed anywhere
+name: release
+on:
+  workflow_call:
+    inputs:
+      kind:
+        description: "base or module"
+        type: string
+        required: true
+    secrets:
+      LJKI_SIGNING_KEY:
+        required: true
+      LJKI_BOT_TOKEN:
+        required: true
+      LJK_GOOGLE_CLIENT_SECRET:
+        required: false
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    env:
+      CARGO_NET_GIT_FETCH_WITH_CLI: "true"
+      TARGET: x86_64-pc-windows-gnu
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Tools (Rust Windows target, MinGW, NSIS)
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q mingw-w64 nsis
+          rustup target add $TARGET
+          pip install -q cryptography
+
+      - name: Access to the private ljki-sdk
+        run: git config --global url."https://x-access-token:${{ secrets.LJKI_BOT_TOKEN }}@github.com/".insteadOf "https://github.com/"
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Version must match the tag
+        id: ver
+        run: |
+          TAG="${GITHUB_REF_NAME#v}"
+          if [ "${{ inputs.kind }}" = "module" ]; then
+            V=$(python3 -c "import json;print(json.load(open('manifest.json'))['version'])")
+            ID=$(python3 -c "import json;print(json.load(open('manifest.json'))['id'])")
+            NAME=$(python3 -c "import json;print(json.load(open('manifest.json'))['name'])")
+            DESC=$(python3 -c "import json;print(json.load(open('manifest.json'))['description'])")
+            MINBASE=$(python3 -c "import json;print(json.load(open('manifest.json')).get('minBase',''))")
+            EXP=$(python3 -c "import json;print('1' if json.load(open('manifest.json')).get('experimental') else '')")
+          else
+            V=$(grep -m1 '^version' Cargo.toml | sed 's/.*"\(.*\)"/\1/'); ID=base; NAME="LJKI Suite"; DESC=""; MINBASE=""; EXP=""
+          fi
+          C=$(grep -m1 '^version' Cargo.toml | sed 's/.*"\(.*\)"/\1/')
+          if [ "$TAG" != "$V" ] || [ "$TAG" != "$C" ]; then
+            echo "::error::Tag v$TAG doesn't match the version (manifest.json $V, Cargo.toml $C)"; exit 1
+          fi
+          {
+            echo "version=$V"; echo "id=$ID"; echo "name=$NAME"; echo "desc=$DESC"; echo "minbase=$MINBASE"; echo "exp=$EXP"
+            echo "tag=$ID-v$V"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Test
+        run: |
+          if [ "${{ inputs.kind }}" = "base" ]; then cargo test --release --no-default-features; else cargo test --release; fi
+
+      - name: Build for Windows
+        env:
+          LJK_GOOGLE_CLIENT_SECRET: ${{ secrets.LJK_GOOGLE_CLIENT_SECRET }}
+          LJKI_REQUIRE_SECRET: ${{ inputs.kind == 'base' && '1' || '' }}
+        run: cargo build --release --target $TARGET
+
+      - name: Get the release tools
+        uses: actions/checkout@v4
+        with:
+          repository: LJKITemp/ljki-releases
+          token: ${{ secrets.LJKI_BOT_TOKEN }}
+          path: _releases
+
+      - name: Package
+        id: pkg
+        run: |
+          mkdir -p _out
+          if [ "${{ inputs.kind }}" = "module" ]; then
+            F="_out/${{ steps.ver.outputs.id }}-${{ steps.ver.outputs.version }}.zip"
+            python3 _releases/tools/ljki_release.py package . target/$TARGET/release/module.exe "$F"
+          else
+            mkdir -p dist/app
+            cp target/$TARGET/release/ljki-suite.exe README.md dist/app/
+            find target/$TARGET/release/build -name WebView2Loader.dll -path '*x64*' | head -1 | xargs -I{} cp {} dist/app/
+            mkdir -p dist/app/models/all-MiniLM-L6-v2
+            HF=https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+            curl -sSfL -o dist/app/models/all-MiniLM-L6-v2/model.onnx $HF/onnx/model.onnx || true
+            curl -sSfL -o dist/app/models/all-MiniLM-L6-v2/vocab.txt $HF/vocab.txt || true
+            F="_out/LJKI-Suite-Setup-${{ steps.ver.outputs.version }}.exe"
+            (cd installer && makensis -V2 -DVERSION=${{ steps.ver.outputs.version }} -DOUTFILE=../$F ljki-suite.nsi)
+          fi
+          echo "file=$F" >> "$GITHUB_OUTPUT"
+
+      - name: Upload to ljki-releases
+        env:
+          GH_TOKEN: ${{ secrets.LJKI_BOT_TOKEN }}
+        run: |
+          PRE=""; case "${{ steps.ver.outputs.version }}" in *-*) PRE="--prerelease";; esac
+          gh release create "${{ steps.ver.outputs.tag }}" "${{ steps.pkg.outputs.file }}" \
+            --repo LJKITemp/ljki-releases $PRE \
+            --title "${{ steps.ver.outputs.name }} ${{ steps.ver.outputs.version }}" \
+            --notes "Built from ${GITHUB_REPOSITORY} at ${GITHUB_SHA::7}."
+
+      - name: Record in index.json
+        env:
+          LJKI_SIGNING_KEY: ${{ secrets.LJKI_SIGNING_KEY }}
+        run: |
+          F="${{ steps.pkg.outputs.file }}"
+          URL="https://github.com/LJKITemp/ljki-releases/releases/download/${{ steps.ver.outputs.tag }}/$(basename "$F")"
+          NOTES=$(git log -1 --format=%s)
+          cd _releases
+          git config user.name "LJKI release bot"; git config user.email "noreply@github.com"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main
+            python3 tools/ljki_release.py add --index index.json --id "${{ steps.ver.outputs.id }}" \
+              --version "${{ steps.ver.outputs.version }}" --url "$URL" --file "../$F" \
+              --name "${{ steps.ver.outputs.name }}" --description "${{ steps.ver.outputs.desc }}" \
+              --notes "$NOTES" --min-base "${{ steps.ver.outputs.minbase }}" ${{ steps.ver.outputs.exp && '--experimental' || '' }}
+            git add index.json
+            git commit -qm "${{ steps.ver.outputs.name }} ${{ steps.ver.outputs.version }}"
+            git push -q origin HEAD:main && exit 0
+            git reset -q --hard origin/main; sleep $((RANDOM % 10 + 3))
+          done
+          echo "::error::Couldn't update index.json"; exit 1
