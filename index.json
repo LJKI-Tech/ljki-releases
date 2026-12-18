@@ -41,6 +41,21 @@
         "url": "https://github.com/LJKITemp/ljki-releases/releases/download/case-admin-v1.0.0/case-admin-1.0.0.zip",
         "version": "1.0.0"
       }
+    },
+    "team-admin": {
+      "description": "Team Tracker and Team Stats: investigative team checklists, due dates and workload.",
+      "experimental": false,
+      "name": "Team Admin",
+      "stable": {
+        "minBase": "1.0.0",
+        "notes": "Release 1.0.0 (approved)",
+        "published": "2026-12-18T03:12:23Z",
+        "sha256": "2cdcd71c279cf4657054a1fd15e9454e7847ea667c349686581835f536829ee7",
+        "sig": "xWVbifg70BCGxYFtRPL4n9VFJnKG7wq81D44mn1FIa+DNXWjWKr17FcqpL2N2gJXIZ9j34tDPRB66shkOtoSDA==",
+        "size": 15192944,
+        "url": "https://github.com/LJKITemp/ljki-releases/releases/download/team-admin-v1.0.0/team-admin-1.0.0.zip",
+        "version": "1.0.0"
+      }
     }
   }
 }
