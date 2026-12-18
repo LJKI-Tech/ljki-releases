@@ -1,1 +1,20 @@
-{"base": {}, "modules": {}}
+{
+  "base": {},
+  "modules": {
+    "budget": {
+      "description": "Case Budgets and Budget Stats: NRE budgets, alerts, forecasts and OPDS deadlines.",
+      "experimental": false,
+      "name": "Budget",
+      "stable": {
+        "minBase": "1.0.0",
+        "notes": "Release 1.0.0 (approved)",
+        "published": "2026-12-18T03:05:24Z",
+        "sha256": "31c4211d40dd0a467d8072a5a71c57f3fa52213b88afcfee3b4fe3c9c3525c84",
+        "sig": "5C8CRRdX0ZGxBGh6xkN/qjDLX6vu0f/tQYwuqCjSdoygjkPJdx7zKJHyMy1IFu87wJCTrS8iOSfx7Z83n2YsBA==",
+        "size": 14998670,
+        "url": "https://github.com/LJKITemp/ljki-releases/releases/download/budget-v1.0.0/budget-1.0.0.zip",
+        "version": "1.0.0"
+      }
+    }
+  }
+}
