@@ -11,13 +11,13 @@ Public home of LJKI Suite's **built, signed packages**. No source code lives her
 Packages are useless on their own: LJKI Suite only runs after an LJK Google sign-in that the LJK Staff Directory
 allows, and it refuses any package whose signature doesn't match the key built into it.
 
-## Secrets (organization level, used by the release workflow)
+## Secrets (repository secrets in each calling repo; the GitHub plan doesn't pass organization secrets to private repos)
 
 | Secret | What it is |
 |---|---|
 | `LJKI_SIGNING_KEY` | base64 Ed25519 private key that signs packages. Its public half is `assets/release-public-key.txt` in ljki-suite |
 | `LJKI_BOT_TOKEN` | a token that can read `ljki-sdk` and write to `ljki-releases` |
-| `LJK_GOOGLE_CLIENT_SECRET` | the Google OAuth client secret baked into the base. Never committed anywhere |
+| `LJK_GOOGLE_CLIENT_SECRET` | the Google OAuth client secret baked into the base (`ljki-suite` only). Never committed anywhere |
 
 ## Publishing by hand
 

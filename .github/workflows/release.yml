@@ -7,7 +7,7 @@
 # it here as a release asset and records it in index.json, which every
 # installed LJKI Suite reads to find updates.
 #
-# Secrets the calling repo passes (set them once as organization secrets):
+# Secrets the calling repo passes (repository secrets in each calling repo):
 #   LJKI_SIGNING_KEY          base64 Ed25519 private key; its public half is built into the base
 #   LJKI_BOT_TOKEN            token that can read ljki-sdk and write to ljki-releases
 #   LJK_GOOGLE_CLIENT_SECRET  Google OAuth client secret (base only); never committed anywhere
