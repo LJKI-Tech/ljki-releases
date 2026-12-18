@@ -3,10 +3,10 @@
     "stable": {
       "minBase": "",
       "notes": "Release the new build as 1.0.0, replacing the published 1.0.0 (approved)",
-      "published": "2026-12-18T18:44:19Z",
-      "sha256": "87cd03dd1c559f049f4e7b306f479738336c4c407f5e6e05a8a91f90331c726e",
-      "sig": "xquv4fXHxagA7akkroA0YMrYTtAcsPw42v1diWYTXWbtiMIJWhG7lcxA62/zPNG9sHfTo3BiIn6KckpIaw4HCg==",
-      "size": 93554829,
+      "published": "2026-12-18T19:24:43Z",
+      "sha256": "f1a86c2b7b83f6e7e6c1c2b185474473f3028679913c81c120d66d32e208a80f",
+      "sig": "qDova3PdvX2alDr69ie4bYLY/FkQD2R3BbZjvRyHW6tID4GJti3CKgOtm5LFvfHreTFiWAqDDLmELzMBaIq/AQ==",
+      "size": 93553779,
       "url": "https://github.com/LJKITemp/ljki-releases/releases/download/base-v1.0.0/LJKI-Suite-Setup-1.0.0.exe",
       "version": "1.0.0"
     }
