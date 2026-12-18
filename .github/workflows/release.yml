@@ -84,7 +84,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.LJKI_BOT_TOKEN }}
         run: |
-          if gh release view "${{ steps.ver.outputs.tag }}" --repo LJKITemp/ljki-releases >/dev/null 2>&1; then
+          if gh release view "${{ steps.ver.outputs.tag }}" --repo LJKI-Tech/ljki-releases >/dev/null 2>&1; then
             if [ "${{ inputs.replace }}" = "true" ]; then
               echo "${{ steps.ver.outputs.tag }} is published; it will be replaced by this build."
               echo "replace=true" >> "$GITHUB_OUTPUT"
@@ -110,7 +110,7 @@ jobs:
         if: steps.check.outputs.published != 'true'
         uses: actions/checkout@v4
         with:
-          repository: LJKITemp/ljki-releases
+          repository: LJKI-Tech/ljki-releases
           token: ${{ secrets.LJKI_BOT_TOKEN }}
           path: _releases
 
@@ -141,11 +141,11 @@ jobs:
           GH_TOKEN: ${{ secrets.LJKI_BOT_TOKEN }}
         run: |
           if [ "${{ steps.check.outputs.replace }}" = "true" ]; then
-            gh release delete "${{ steps.ver.outputs.tag }}" --repo LJKITemp/ljki-releases --yes --cleanup-tag
+            gh release delete "${{ steps.ver.outputs.tag }}" --repo LJKI-Tech/ljki-releases --yes --cleanup-tag
           fi
           PRE=""; case "${{ steps.ver.outputs.version }}" in *-*) PRE="--prerelease";; esac
           gh release create "${{ steps.ver.outputs.tag }}" "${{ steps.pkg.outputs.file }}" \
-            --repo LJKITemp/ljki-releases $PRE \
+            --repo LJKI-Tech/ljki-releases $PRE \
             --title "${{ steps.ver.outputs.name }} ${{ steps.ver.outputs.version }}" \
             --notes "Built from ${GITHUB_REPOSITORY} at ${GITHUB_SHA::7}."
 
@@ -155,7 +155,7 @@ jobs:
           LJKI_SIGNING_KEY: ${{ secrets.LJKI_SIGNING_KEY }}
         run: |
           F="${{ steps.pkg.outputs.file }}"
-          URL="https://github.com/LJKITemp/ljki-releases/releases/download/${{ steps.ver.outputs.tag }}/$(basename "$F")"
+          URL="https://github.com/LJKI-Tech/ljki-releases/releases/download/${{ steps.ver.outputs.tag }}/$(basename "$F")"
           NOTES=$(git log -1 --format=%s)
           cd _releases
           git config user.name "LJKI release bot"; git config user.email "noreply@github.com"

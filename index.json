@@ -7,7 +7,7 @@
       "sha256": "0bd56a9e90e6ec010dedb57c51a9b0d9116ac0e7c018eb18600b9d8aa0ed9704",
       "sig": "+4whUV7P76TzX4CR9ovBvsiSXGRpZrVkcdebTVuCO0H4ScWXSP5icWMM8ANM4WmAJgt4fYMV7Yieuzpfjw8JAw==",
       "size": 93670397,
-      "url": "https://github.com/LJKITemp/ljki-releases/releases/download/base-v1.0.0/LJKI-Suite-Setup-1.0.0.exe",
+      "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/base-v1.0.0/LJKI-Suite-Setup-1.0.0.exe",
       "version": "1.0.0"
     }
   },
@@ -23,7 +23,7 @@
         "sha256": "82c01435743f20a9c9a613af9de5fc50bd60427318e90815e89bafb08cde3728",
         "sig": "vimhIXW/tQzlha8HOit0n+LRbFLwTBQxtibHLLtSjOJ+5Pe8GLk3qhBfJ1Q7hs1AetCfuZtGEwZ/cc6lZxcCDQ==",
         "size": 15030044,
-        "url": "https://github.com/LJKITemp/ljki-releases/releases/download/budget-v1.0.0/budget-1.0.0.zip",
+        "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/budget-v1.0.0/budget-1.0.0.zip",
         "version": "1.0.0"
       }
     },
@@ -38,7 +38,7 @@
         "sha256": "a66f03181b1e87c17f820f1ad94360277a4b385ffb3456d661a778a50172ece9",
         "sig": "3BZH82SIxODOfPkPt0wawcvSuQMJLdTZfLmFblVCzyKM2HMRY+DGz7s7FiysvZzjpq6jz991HhOUffaX2G7JCQ==",
         "size": 15003726,
-        "url": "https://github.com/LJKITemp/ljki-releases/releases/download/case-admin-v1.0.0/case-admin-1.0.0.zip",
+        "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/case-admin-v1.0.0/case-admin-1.0.0.zip",
         "version": "1.0.0"
       }
     },
@@ -53,7 +53,7 @@
         "sha256": "41c157d152a60164ab7d2697b6937288dea53cd588e9795c1becb7927eea85a2",
         "sig": "aw8MiimzanjMP3fy6nEzLFGpKaGX8BlPI/zZDctWC9Dk2+jQh7p8jIXkWW2SMTJVBiHqATaaC0vcxcWYHkQGCA==",
         "size": 15070744,
-        "url": "https://github.com/LJKITemp/ljki-releases/releases/download/team-v1.0.0/team-1.0.0.zip",
+        "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/team-v1.0.0/team-1.0.0.zip",
         "version": "1.0.0"
       }
     },
@@ -68,7 +68,7 @@
         "sha256": "136182c50c8d53e52529890feec36b5d4382e84a18e072b2f059343b7851027b",
         "sig": "QjuDT8H+kXgJnGoyx3Z75pSe0uxL9CUyGGs8T1JpnkMLploMDeOxvjzodaNTbX+OlY8TU5fIT+/Ag+Js72gDCg==",
         "size": 15225651,
-        "url": "https://github.com/LJKITemp/ljki-releases/releases/download/team-admin-v1.0.0/team-admin-1.0.0.zip",
+        "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/team-admin-v1.0.0/team-admin-1.0.0.zip",
         "version": "1.0.0"
       }
     }

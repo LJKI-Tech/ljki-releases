@@ -26,5 +26,5 @@ export LJKI_SIGNING_KEY=...
 python3 tools/ljki_release.py package ../ljki-module-budget module.exe budget-2.0.1.zip
 # upload the file as a release asset, then:
 python3 tools/ljki_release.py add --index index.json --id budget --version 2.0.1 \
-  --url https://github.com/LJKITemp/ljki-releases/releases/download/budget-v2.0.1/budget-2.0.1.zip --file budget-2.0.1.zip
+  --url https://github.com/LJKI-Tech/ljki-releases/releases/download/budget-v2.0.1/budget-2.0.1.zip --file budget-2.0.1.zip
 ```
