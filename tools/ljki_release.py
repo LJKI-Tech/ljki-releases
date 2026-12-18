@@ -7,7 +7,7 @@
       Prints the file's SHA-256 and Ed25519 signature (key: env LJKI_SIGNING_KEY, base64).
   add      --index index.json --id base|<module id> --version V --url URL --file F
            [--name N] [--description D] [--notes T] [--min-base V] [--experimental]
-      Signs F and records it in index.json. A version with "-" (2.1.0-beta.1)
+      Signs F and records it in index.json. A version with "-" (1.1.0-beta.1)
       goes to the beta channel, any other to stable.
   keygen
       Makes a new signing key pair (prints both; keep the private key secret).

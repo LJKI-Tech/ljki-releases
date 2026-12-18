@@ -4,7 +4,7 @@ Public home of LJKI Suite's **built, signed packages**. No source code lives her
 
 - `index.json` lists the newest stable and beta version of the LJKI Suite base and of every module, with each
   file's download link, SHA-256 and Ed25519 signature. Every installed LJKI Suite reads it to find updates.
-- The files themselves are assets of this repo's GitHub releases (tags like `base-v2.0.0`, `budget-v2.0.0`).
+- The files themselves are assets of this repo's GitHub releases (tags like `base-v1.0.0`, `budget-v1.0.0`).
 - `.github/workflows/release.yml` is the shared release workflow every LJKI repo calls when a version tag is pushed.
 - `tools/ljki_release.py` packages, signs and records a release (the workflow uses it; it also works by hand).
 

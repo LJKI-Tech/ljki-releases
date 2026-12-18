@@ -1,8 +1,9 @@
 # Reusable release workflow for every LJKI Suite repo.
 #
-# Called from ljki-suite and each ljki-module-* repo on every push to main (and
-# on version tags). If the version in Cargo.toml / manifest.json isn't published
-# yet, it is released: 2.1.0 to stable, 2.1.0-beta.1 to Beta Testers only. It tests, builds the Windows
+# Called from ljki-suite and each ljki-module-* repo when someone runs their
+# release workflow by hand (Actions > release > Run workflow) or pushes a v* tag.
+# Pushing to main does not release. If the version in Cargo.toml / manifest.json
+# isn't published yet, it is released: 1.1.0 to stable, 1.1.0-beta.1 to Beta Testers only. It tests, builds the Windows
 # program, packages it (module zip, or the base installer), signs it, uploads
 # it here as a release asset and records it in index.json, which every
 # installed LJKI Suite reads to find updates.
