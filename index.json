@@ -33,11 +33,11 @@
       "name": "Case Admin",
       "stable": {
         "minBase": "1.0.0",
-        "notes": "Release 1.0.0 (approved)",
-        "published": "2026-12-18T03:08:46Z",
-        "sha256": "a66f03181b1e87c17f820f1ad94360277a4b385ffb3456d661a778a50172ece9",
-        "sig": "3BZH82SIxODOfPkPt0wawcvSuQMJLdTZfLmFblVCzyKM2HMRY+DGz7s7FiysvZzjpq6jz991HhOUffaX2G7JCQ==",
-        "size": 15003726,
+        "notes": "Release the new build as 1.0.0, replacing the published 1.0.0 (approved)",
+        "published": "2026-12-20T01:39:15Z",
+        "sha256": "2896c43d1badcc932391e6c557224e294d115dbe683c1bb1e67cae442912f509",
+        "sig": "z9MqXelBabVWpdfQ6t8WY7qIrVhfBK80/sB/m6NPvpDEa1s58Of2vnja0hxPgEAUDct/hcfR5ikqA0Wm3M1qDg==",
+        "size": 15062768,
         "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/case-admin-v1.0.0/case-admin-1.0.0.zip",
         "version": "1.0.0"
       }
