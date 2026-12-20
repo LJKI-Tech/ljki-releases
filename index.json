@@ -49,10 +49,10 @@
       "stable": {
         "minBase": "1.0.0",
         "notes": "Release the new build as 1.0.0, replacing the published 1.0.0 (approved)",
-        "published": "2026-12-18T23:07:54Z",
-        "sha256": "41c157d152a60164ab7d2697b6937288dea53cd588e9795c1becb7927eea85a2",
-        "sig": "aw8MiimzanjMP3fy6nEzLFGpKaGX8BlPI/zZDctWC9Dk2+jQh7p8jIXkWW2SMTJVBiHqATaaC0vcxcWYHkQGCA==",
-        "size": 15070744,
+        "published": "2026-12-20T01:39:23Z",
+        "sha256": "bd44d0d16d95752ed3d3ee3d29ddbf7924d58ba3880fb137267593275ebfde21",
+        "sig": "3M95llvKKXmJpdZLa5WQbJ2JFDBitANpg0/bPxm75p0VUTXKXGKj5cRQTyiS07CkO6yPZ+kKDkGVipwUORHYAQ==",
+        "size": 15104419,
         "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/team-v1.0.0/team-1.0.0.zip",
         "version": "1.0.0"
       }
