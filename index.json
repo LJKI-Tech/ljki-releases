@@ -19,10 +19,10 @@
       "stable": {
         "minBase": "1.0.0",
         "notes": "Release the new build as 1.0.0, replacing the published 1.0.0 (approved)",
-        "published": "2026-12-18T22:14:29Z",
-        "sha256": "82c01435743f20a9c9a613af9de5fc50bd60427318e90815e89bafb08cde3728",
-        "sig": "vimhIXW/tQzlha8HOit0n+LRbFLwTBQxtibHLLtSjOJ+5Pe8GLk3qhBfJ1Q7hs1AetCfuZtGEwZ/cc6lZxcCDQ==",
-        "size": 15030044,
+        "published": "2026-12-20T01:38:59Z",
+        "sha256": "4bdc35294d15c9fc070180942a7d838f6c59e782fa537ff9e259183fa5572647",
+        "sig": "x5jpaK+hEHJQxq6gbJrng9uBgEahnUBqUH+HWLMQgWmCARbeaDqcfwe+r+hXuuBR3IllWFRl0YoxLKNjNqjBAA==",
+        "size": 15064924,
         "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/budget-v1.0.0/budget-1.0.0.zip",
         "version": "1.0.0"
       }
