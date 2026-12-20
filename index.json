@@ -58,16 +58,16 @@
       }
     },
     "team-admin": {
-      "description": "Overview, Team Tracker and Team Stats: investigative team checklists, 30-/60-day reviews, due dates and workload.",
+      "description": "Overview, Team Tracker, Team Stats and Doc Center: investigative team checklists, 30-/60-day reviews, due dates and workload.",
       "experimental": false,
       "name": "Team Admin",
       "stable": {
         "minBase": "1.0.0",
         "notes": "Release the new build as 1.0.0, replacing the published 1.0.0 (approved)",
-        "published": "2026-12-20T01:39:17Z",
-        "sha256": "ada50eccf0d84a61db035b9ee2ca51d73bc1b24d828977162393942cca68bf30",
-        "sig": "VkHm+4gZ9cFZ4+MGN/HZLBaZEopiJj5UHNm1ZrMt90ijGaftRXu2/AJA4YH9T6w1k9g+FaqfDJnTJMRfuf0xCA==",
-        "size": 15272686,
+        "published": "2026-12-20T06:00:18Z",
+        "sha256": "be3c8125d03ff09a4dab77741a37146f742ecf6395f2f9345907a2735f4df536",
+        "sig": "wY8pYzTVXPVNeB2+5ODvlc0vRhBhz9Sa0RW1KUL1MNCatDPqXX99PZwnL67Hrh9/r0U02XLU52wOQhBVgx/+Dg==",
+        "size": 15289761,
         "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/team-admin-v1.0.0/team-admin-1.0.0.zip",
         "version": "1.0.0"
       }
