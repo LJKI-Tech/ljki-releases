@@ -2,13 +2,13 @@
   "base": {
     "stable": {
       "minBase": "",
-      "notes": "Release the new build as 1.0.0, replacing the published 1.0.0 (approved)",
-      "published": "2026-12-20T06:01:33Z",
-      "sha256": "9382aeb1e4a7ca29c09d087addd23a3daccd5d7425fc59ce98ab6e9073f69cf9",
-      "sig": "Vr9noZfuXDZecLs76nPlgh4TSZbrNeWZzT1WsapGENUWlXnb3mAWfc+Dygxi7BS2s2eVYeDS24Gm0J/nPyXGDw==",
-      "size": 93700375,
-      "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/base-v1.0.0/LJKI-Suite-Setup-1.0.0.exe",
-      "version": "1.0.0"
+      "notes": "Merge pull request #8 from LJKI-Tech/claude/release-1.1.0",
+      "published": "2026-12-21T18:02:39Z",
+      "sha256": "0fffe079515a9bfc87ff43034eda55d2eae1ba688f0b646c1db4c26338fac56c",
+      "sig": "38ZdgvzImvWBr4+5pA/HJmXaebM81Up3M/RVEHQC02C50ih8z1h6O+bQF4vgVDnG3zySPKKxpqr+I4oWJ46zBQ==",
+      "size": 93704588,
+      "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/base-v1.1.0/LJKI-Suite-Setup-1.1.0.exe",
+      "version": "1.1.0"
     }
   },
   "modules": {
