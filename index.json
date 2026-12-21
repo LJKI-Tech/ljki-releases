@@ -63,13 +63,13 @@
       "name": "Team Admin",
       "stable": {
         "minBase": "1.0.0",
-        "notes": "Merge pull request #4 from LJKI-Tech/claude/first-load-refresh",
-        "published": "2026-12-21T18:01:02Z",
-        "sha256": "49c3c377945b664b56c57d6a4efa1be79c4f231b1705ca61f3bebfd0f7153bd5",
-        "sig": "Qk8t0Gl09A+vod47RhDWiO756SjsgsYEEJ8BAb/bgUk+9zeAguk1q8BxA6mPZw8itYYeGkoZUFQhDHoklqhrAA==",
-        "size": 15286448,
-        "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/team-admin-v1.1.0/team-admin-1.1.0.zip",
-        "version": "1.1.0"
+        "notes": "Release the new build as 1.0.0, replacing the published 1.0.0: Team Admin shows CaseFox data as soon as it loads",
+        "published": "2026-12-21T18:28:12Z",
+        "sha256": "cc7b57820dc005a059539e7acd651f60163cac3366afb98da178c0a3e51280eb",
+        "sig": "bN1VGmfQlX0FYNljXZuNy6wSGT3M16fP6BW4pHF1V+65f5iIX4ILqPs2hyv6Vx03h1L8eHpbRAIVYoqg6x/jCQ==",
+        "size": 15286411,
+        "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/team-admin-v1.0.0/team-admin-1.0.0.zip",
+        "version": "1.0.0"
       }
     }
   }
