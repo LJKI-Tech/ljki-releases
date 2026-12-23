@@ -48,11 +48,11 @@
       "name": "Team",
       "stable": {
         "minBase": "1.0.0",
-        "notes": "My Work shows CaseFox tasks, who has them and when they are due",
-        "published": "2026-12-23T20:08:02Z",
-        "sha256": "1e562d7244ec40b0a0165b86524cdc884ba96620a830e31fe427f0ff0b02c2e2",
-        "sig": "0YR70dYNyFlaST1tRi4WwYhkkvt5kQDlhU/HFfIa0zTZsZ+l4sr71yvtZR6LLotElXEtMiwbUNbE70u5pVxzDg==",
-        "size": 15511120,
+        "notes": "My Work lists packets for the person CaseFox assigned",
+        "published": "2026-12-23T21:17:54Z",
+        "sha256": "971d5b17af4801167d1217787763df5353f875eb5da3d1c0ad134f3610eede7d",
+        "sig": "DrAt1QXAyoLJlBhLOqjXG4nqccHYD4iR7Vt1xEsJ0baj5w7E6DMY7YeLEkKIEYUh29Q99kSmD2vZmWH0tlV1AQ==",
+        "size": 15525277,
         "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/team-v1.0.0/team-1.0.0.zip",
         "version": "1.0.0"
       }
