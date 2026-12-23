@@ -63,11 +63,11 @@
       "name": "Team Admin",
       "stable": {
         "minBase": "1.0.0",
-        "notes": "Late packets and Team Stats count for the person CaseFox assigned",
-        "published": "2026-12-23T21:17:58Z",
-        "sha256": "b1ef8725625f624a1b593bd2bffd045e730130031a50b4c80350b96fa777c8c2",
-        "sig": "R8yZ25yRL+ug+y6oZ0GoigBfxtvFPu70vhF/eh7lIVEiGIxd85Op3nh8QzI8t1JvquACA4FvGgRKdiuO7VrQAw==",
-        "size": 15754151,
+        "notes": "New Needs a CaseFox task list, and Team Stats show what each person was assigned or logged",
+        "published": "2026-12-23T23:40:24Z",
+        "sha256": "012d1272d09a5f0a9a8dd5aa4c69f209ed76e7529c873de12e22f04f09561955",
+        "sig": "nyrEonlkADmVDGaA/AREv05LZ8Bbf5H3Uf5KhD3XzkjmnhetDXKBtraVeRaskdpgCvUhBe5mfh3eVR5PgDi2BA==",
+        "size": 15782663,
         "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/team-admin-v1.0.0/team-admin-1.0.0.zip",
         "version": "1.0.0"
       }
