@@ -18,11 +18,11 @@
       "name": "Budget",
       "stable": {
         "minBase": "1.0.0",
-        "notes": "Rebuilt to match the rest of LJKI Suite 1.0.0",
-        "published": "2026-12-23T02:34:38Z",
-        "sha256": "0726d6c7ead4e1605a6e5c377a77a3b29d5a7f32342dfc33168d4f0520c98799",
-        "sig": "sLIQk+goXRIv+TH+HCPAW/QAxdg2mqpBwESoOKxXDkx4pnAjHavRf/NN9eZbE1bbDuMMISSFtMrWGEOkCBchCw==",
-        "size": 15281717,
+        "notes": "New Overview page, a cleaner look, and a blank Request more hours email",
+        "published": "2026-12-23T05:46:08Z",
+        "sha256": "f48854cb073c30d5d83077b97067bb760b2c6b4e17b5493377e6491fee23d4e4",
+        "sig": "qGVAHNkGpqXlW+Hg0B5NSzdptu5g1+IgjbNhOeTN3ZGPeJgM5kPt4E94pxbJIaV4mTXTbcCQhsyqdDuyEn+gBA==",
+        "size": 15287446,
         "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/budget-v1.0.0/budget-1.0.0.zip",
         "version": "1.0.0"
       }
