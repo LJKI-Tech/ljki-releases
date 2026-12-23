@@ -2,11 +2,11 @@
   "base": {
     "stable": {
       "minBase": "",
-      "notes": "Reads the CaseFox task report, and more accurate finished tasks",
-      "published": "2026-12-23T20:07:57Z",
-      "sha256": "4fe01e14c7522434470ae840ab9511e9c83286579fbd0ce03c3013e024d17fe6",
-      "sig": "TnoWr8kruleAXcWD2bz43sBx3U+bKqpKTEhxU1p8vd/i/8ijV/5bTMiDAl+VbdahIJaobyOHJCYD93fCzoJyBg==",
-      "size": 93981721,
+      "notes": "Packets count for the person CaseFox assigned",
+      "published": "2026-12-23T21:18:38Z",
+      "sha256": "6847637278e28cfc5675431855c476347ba4f5e85e4cda56b0f1f5ef74ce6fae",
+      "sig": "Dx0lY9nZ1groqv4ZgCk+nDDJxLOc/IBrBJFWuWSHk+RfRIbXupkE1BL0iXandTE8U3avkKIpq42bzZvmXbhtBw==",
+      "size": 93997138,
       "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/base-v1.0.0/LJKI-Suite-Setup-1.0.0.exe",
       "version": "1.0.0"
     }
