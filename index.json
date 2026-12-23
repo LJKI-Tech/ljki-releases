@@ -18,11 +18,11 @@
       "name": "Budget",
       "stable": {
         "minBase": "1.0.0",
-        "notes": "Release the new build as 1.0.0, replacing the published 1.0.0 (approved)",
-        "published": "2026-12-20T01:38:59Z",
-        "sha256": "4bdc35294d15c9fc070180942a7d838f6c59e782fa537ff9e259183fa5572647",
-        "sig": "x5jpaK+hEHJQxq6gbJrng9uBgEahnUBqUH+HWLMQgWmCARbeaDqcfwe+r+hXuuBR3IllWFRl0YoxLKNjNqjBAA==",
-        "size": 15064924,
+        "notes": "Rebuilt to match the rest of LJKI Suite 1.0.0",
+        "published": "2026-12-23T02:34:38Z",
+        "sha256": "0726d6c7ead4e1605a6e5c377a77a3b29d5a7f32342dfc33168d4f0520c98799",
+        "sig": "sLIQk+goXRIv+TH+HCPAW/QAxdg2mqpBwESoOKxXDkx4pnAjHavRf/NN9eZbE1bbDuMMISSFtMrWGEOkCBchCw==",
+        "size": 15281717,
         "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/budget-v1.0.0/budget-1.0.0.zip",
         "version": "1.0.0"
       }
