@@ -2,11 +2,11 @@
   "base": {
     "stable": {
       "minBase": "",
-      "notes": "Staff access comes from the Staff Directory, faster CaseFox loading, and fixes",
-      "published": "2026-12-23T02:40:09Z",
-      "sha256": "e2028a780e865133fa127668f3e701ae24147c4265dd2b3d081a1b09a52df23c",
-      "sig": "qdxTTyW6dJleZbuF+mof3fSquO8hDZwmPDLsHGbyPtvcY4napaQ9/+jrHYTjjnJl9taGRk9g1b1/4PEW0tK8Bg==",
-      "size": 93945131,
+      "notes": "Reads the CaseFox task report, and more accurate finished tasks",
+      "published": "2026-12-23T20:07:57Z",
+      "sha256": "4fe01e14c7522434470ae840ab9511e9c83286579fbd0ce03c3013e024d17fe6",
+      "sig": "TnoWr8kruleAXcWD2bz43sBx3U+bKqpKTEhxU1p8vd/i/8ijV/5bTMiDAl+VbdahIJaobyOHJCYD93fCzoJyBg==",
+      "size": 93981721,
       "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/base-v1.0.0/LJKI-Suite-Setup-1.0.0.exe",
       "version": "1.0.0"
     }
