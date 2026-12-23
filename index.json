@@ -63,11 +63,11 @@
       "name": "Team Admin",
       "stable": {
         "minBase": "1.0.0",
-        "notes": "Release the new build as 1.0.0, replacing the published 1.0.0: Team Admin shows CaseFox data as soon as it loads",
-        "published": "2026-12-21T18:28:12Z",
-        "sha256": "cc7b57820dc005a059539e7acd651f60163cac3366afb98da178c0a3e51280eb",
-        "sig": "bN1VGmfQlX0FYNljXZuNy6wSGT3M16fP6BW4pHF1V+65f5iIX4ILqPs2hyv6Vx03h1L8eHpbRAIVYoqg6x/jCQ==",
-        "size": 15286411,
+        "notes": "Team Stats by employee, custody, charges and county, checklist trends, and case roles from CaseFox",
+        "published": "2026-12-23T02:38:00Z",
+        "sha256": "ccab0455a0e82b295e2a0ac4e5102fa3ef36731a661c5aa73dc70f5da47245ce",
+        "sig": "W6LZjTRDREUsdrTbg5yTxjmEi0fNb84YaPZW0senA1gcy8OMval7B2+eNOfWwclLS8ExfC7JUzKvmN66hjqPAQ==",
+        "size": 15633532,
         "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/team-admin-v1.0.0/team-admin-1.0.0.zip",
         "version": "1.0.0"
       }
