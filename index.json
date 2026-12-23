@@ -2,11 +2,11 @@
   "base": {
     "stable": {
       "minBase": "",
-      "notes": "Release the new build as 1.0.0, replacing the published 1.0.0: CaseFox data loads right after sign-in, with an Updating CaseFox data notice",
-      "published": "2026-12-21T18:29:48Z",
-      "sha256": "4262717886bb107556c2791a0788a6af41f7e5a23c0de487d8ef82df4eae936a",
-      "sig": "rkN+QAENV5lODNSYq0GNJo4PrcklsNei9l385THKdUaoA16WTYZ1e4rCh7sJGcSBjnl5VXZ8qySsD9kp7IfKCA==",
-      "size": 93704069,
+      "notes": "Staff access comes from the Staff Directory, faster CaseFox loading, and fixes",
+      "published": "2026-12-23T02:40:09Z",
+      "sha256": "e2028a780e865133fa127668f3e701ae24147c4265dd2b3d081a1b09a52df23c",
+      "sig": "qdxTTyW6dJleZbuF+mof3fSquO8hDZwmPDLsHGbyPtvcY4napaQ9/+jrHYTjjnJl9taGRk9g1b1/4PEW0tK8Bg==",
+      "size": 93945131,
       "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/base-v1.0.0/LJKI-Suite-Setup-1.0.0.exe",
       "version": "1.0.0"
     }
