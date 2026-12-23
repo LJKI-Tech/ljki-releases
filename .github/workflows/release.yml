@@ -128,8 +128,12 @@ jobs:
             find target/$TARGET/release/build -name WebView2Loader.dll -path '*x64*' | head -1 | xargs -I{} cp {} dist/app/
             mkdir -p dist/app/models/all-MiniLM-L6-v2
             HF=https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41
-            curl -sSfL -o dist/app/models/all-MiniLM-L6-v2/model.onnx $HF/onnx/model.onnx || true
-            curl -sSfL -o dist/app/models/all-MiniLM-L6-v2/vocab.txt $HF/vocab.txt || true
+            curl -sSfL --retry 5 -o dist/app/models/all-MiniLM-L6-v2/model.onnx $HF/onnx/model.onnx
+            curl -sSfL --retry 5 -o dist/app/models/all-MiniLM-L6-v2/vocab.txt $HF/vocab.txt
+            # Smart matching needs both files; without them, stop before anything is released.
+            for M in model.onnx vocab.txt; do
+              [ -s "dist/app/models/all-MiniLM-L6-v2/$M" ] || { echo "::error::The smart matching file $M is missing"; exit 1; }
+            done
             F="_out/LJKI-Suite-Setup-${{ steps.ver.outputs.version }}.exe"
             (cd installer && makensis -V2 -DVERSION=${{ steps.ver.outputs.version }} -DOUTFILE=../$F ljki-suite.nsi)
           fi
