@@ -48,11 +48,11 @@
       "name": "Team",
       "stable": {
         "minBase": "1.0.0",
-        "notes": "My Work with case status, comments, custody, packet parts, NRE and charges",
-        "published": "2026-12-23T02:38:15Z",
-        "sha256": "21107895a8142be72b8e4811a91e43a1ea3ba15ed1d2b3f47b0868f5141f4feb",
-        "sig": "kqWr1b4qhaO87nivJ6ZcYmCMpp1pjrN/ofHg8jhQtBMrqcYR6N3/dEA3OA+d2uuGPPqV3e8dK830rHZVKQNMAw==",
-        "size": 15429561,
+        "notes": "My Work shows CaseFox tasks, who has them and when they are due",
+        "published": "2026-12-23T20:08:02Z",
+        "sha256": "1e562d7244ec40b0a0165b86524cdc884ba96620a830e31fe427f0ff0b02c2e2",
+        "sig": "0YR70dYNyFlaST1tRi4WwYhkkvt5kQDlhU/HFfIa0zTZsZ+l4sr71yvtZR6LLotElXEtMiwbUNbE70u5pVxzDg==",
+        "size": 15511120,
         "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/team-v1.0.0/team-1.0.0.zip",
         "version": "1.0.0"
       }
