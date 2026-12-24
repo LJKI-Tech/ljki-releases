@@ -18,11 +18,11 @@
       "name": "Budget",
       "stable": {
         "minBase": "1.0.0",
-        "notes": "Overview shows NRE expirations beside This week, with the risk matrix and NRE deadline charts below",
-        "published": "2026-12-23T17:33:27Z",
-        "sha256": "40b446ce9831c5f87758dfb8a3334601aaf7e054a0798203cd1dfb870867fd1a",
-        "sig": "LGO28ltgN9nw8QRpBNo9SPnuTfBrgCDn6b2itnxxP6/lpUHVgXb3mfcRBXJehcmR0wv2kgXvmUpoA7jEFsmKBw==",
-        "size": 15287555,
+        "notes": "Budget follows the Budget script, and Request more hours saves additional funding emails as Gmail drafts",
+        "published": "2026-12-24T20:11:18Z",
+        "sha256": "d90e36722475dedab12775a176741164659d187738b0d4e92478be2fdc1c5b92",
+        "sig": "zYgMSLhCtG+52oBL1il88goVH2rum6oNDsqKaujqoerS+zTnWt6HiqUSApl8jeZJz5qhC9DCDsA9AQ9/GSdPDw==",
+        "size": 15739058,
         "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/budget-v1.0.0/budget-1.0.0.zip",
         "version": "1.0.0"
       }
