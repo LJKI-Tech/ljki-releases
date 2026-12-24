@@ -2,11 +2,11 @@
   "base": {
     "stable": {
       "minBase": "",
-      "notes": "Court dates show in LJKI Suite only and are no longer added to Google Calendar",
-      "published": "2026-12-24T20:13:17Z",
-      "sha256": "15d8abd2d97a2e838a1b255aaf1fdd10a47dee85dcacb3822697eb1c0e2fe18b",
-      "sig": "hBvYUY0pn99vq2QDNy1P2eNeDw1PaFyDx1zzlzh7eBq0GtkForrt00vseF0D1SeTGNovanpC8ClDx2m72YeqCA==",
-      "size": 94036729,
+      "notes": "Upcoming court dates LJKI Suite added to Google Calendar are removed; they still show in the app",
+      "published": "2026-12-24T21:16:59Z",
+      "sha256": "9ec3adb6aab1bcfccd2e8b5847dc83b2bacd0bc82f088743cbc063b078a9a94f",
+      "sig": "swS9UJl7D+4Wr3B4Osqorrd07WniRlXf+LGtn58MDo3l3ZQHhOTIry7aajcIi1UNLonZqaIFf1JlsJjam1PCBA==",
+      "size": 94051953,
       "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/base-v1.0.0/LJKI-Suite-Setup-1.0.0.exe",
       "version": "1.0.0"
     }
