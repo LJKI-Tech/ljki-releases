@@ -2,11 +2,11 @@
   "base": {
     "stable": {
       "minBase": "",
-      "notes": "Packets nobody has in CaseFox count for nobody, and new Team Stats per person",
-      "published": "2026-12-23T23:42:26Z",
-      "sha256": "854dcb3d219a5f7a3745440e18b5e12d944a75b2fd32d12147330966422a39f1",
-      "sig": "lvcFyR4MelSGFqZiXvGFCyYxUwCUcu034nPYEQuN+2GzezW4zaqqOXjGqLdsbpuwup/jztv7FFxJpu+ncNYHBA==",
-      "size": 94016370,
+      "notes": "Cases on hold, with a warrant or out of funding are paused, and due dates move back while they are",
+      "published": "2026-12-24T19:02:40Z",
+      "sha256": "26323f7bf462a0fd035a903ba8aa8818583be8aeda9a6162bb6767962998f737",
+      "sig": "wBUVMEvTkw/y/+fW97W4C8LxKX93gu/wJG8jRYbKmQdvcmKimi2dyGlRLIKEPA+9/aCMzi0Lnz7jZbBaBtT2Aw==",
+      "size": 94041613,
       "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/base-v1.0.0/LJKI-Suite-Setup-1.0.0.exe",
       "version": "1.0.0"
     }
