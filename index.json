@@ -2,11 +2,11 @@
   "base": {
     "stable": {
       "minBase": "",
-      "notes": "Cases on hold, with a warrant or out of funding are paused, and due dates move back while they are",
-      "published": "2026-12-24T19:02:40Z",
-      "sha256": "26323f7bf462a0fd035a903ba8aa8818583be8aeda9a6162bb6767962998f737",
-      "sig": "wBUVMEvTkw/y/+fW97W4C8LxKX93gu/wJG8jRYbKmQdvcmKimi2dyGlRLIKEPA+9/aCMzi0Lnz7jZbBaBtT2Aw==",
-      "size": 94041613,
+      "notes": "Court dates show in LJKI Suite only and are no longer added to Google Calendar",
+      "published": "2026-12-24T20:13:17Z",
+      "sha256": "15d8abd2d97a2e838a1b255aaf1fdd10a47dee85dcacb3822697eb1c0e2fe18b",
+      "sig": "hBvYUY0pn99vq2QDNy1P2eNeDw1PaFyDx1zzlzh7eBq0GtkForrt00vseF0D1SeTGNovanpC8ClDx2m72YeqCA==",
+      "size": 94036729,
       "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/base-v1.0.0/LJKI-Suite-Setup-1.0.0.exe",
       "version": "1.0.0"
     }
