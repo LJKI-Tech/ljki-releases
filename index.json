@@ -63,11 +63,11 @@
       "name": "Team Admin",
       "stable": {
         "minBase": "1.0.0",
-        "notes": "The Needs a CaseFox task list is off the Overview",
-        "published": "2026-12-24T00:02:23Z",
-        "sha256": "73643d7f03c4c1005716a41356ed8681ff1bf28b324068501b072a71f923e474",
-        "sig": "TbYPjsCP859k97LQMyWOBQA6HxkLIuMxoZIHzLBuFeVpn89xMjLU8TGnLE+4tqWh9kXYB+zRvgDGtu4r0BClAA==",
-        "size": 15782175,
+        "notes": "Pause or resume a case, choose to pause or proceed when 1 hour of funding is left, and see closed cases",
+        "published": "2026-12-24T19:00:58Z",
+        "sha256": "9262851408305f6129649518f55dacc569b61d6c4e4ada556838903f199a3f82",
+        "sig": "AvJtVVp9VMxpxjGYghIafhilTkIRBjOiJYdcWIiienIQUmi+QYy81ci0S1+7Tsuds4x3t14ca1BXhymVru+RAw==",
+        "size": 15832661,
         "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/team-admin-v1.0.0/team-admin-1.0.0.zip",
         "version": "1.0.0"
       }
