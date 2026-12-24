@@ -48,11 +48,11 @@
       "name": "Team",
       "stable": {
         "minBase": "1.0.0",
-        "notes": "My Work shows packets that are not assigned in CaseFox",
-        "published": "2026-12-23T23:40:56Z",
-        "sha256": "6df4c548b7a93d492f7ffea5e05fb208a4074537140c57ba93c43d4a5fad1a45",
-        "sig": "GWkaJVjrcq92A9TDjdn1eAow7VfEoq4xkZxLpTahYECjzOccADZZ7HihukCHxsJWuWeQGW4kd4gioZUkDdoRDA==",
-        "size": 15550844,
+        "notes": "My Work shows paused, low funding and closed cases, with a notice when a case is paused or resumed",
+        "published": "2026-12-24T19:00:54Z",
+        "sha256": "90d87a9e4ccef11721ddb88cd8de3e2e6664996b1f46c083a4237e8ef68cfd2f",
+        "sig": "HLmgw4wz3/nt3+gSBCnRkCKAYMza7Qp97DktTLp6YWRoQrHcMUguydZt4VSFEfy1Ak65RxW2LZWJx6lpuVKQCQ==",
+        "size": 15593166,
         "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/team-v1.0.0/team-1.0.0.zip",
         "version": "1.0.0"
       }
