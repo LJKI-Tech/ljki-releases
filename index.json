@@ -63,11 +63,11 @@
       "name": "Team Admin",
       "stable": {
         "minBase": "1.0.0",
-        "notes": "New Needs a CaseFox task list, and Team Stats show what each person was assigned or logged",
-        "published": "2026-12-23T23:40:24Z",
-        "sha256": "012d1272d09a5f0a9a8dd5aa4c69f209ed76e7529c873de12e22f04f09561955",
-        "sig": "nyrEonlkADmVDGaA/AREv05LZ8Bbf5H3Uf5KhD3XzkjmnhetDXKBtraVeRaskdpgCvUhBe5mfh3eVR5PgDi2BA==",
-        "size": 15782663,
+        "notes": "The Needs a CaseFox task list is off the Overview",
+        "published": "2026-12-24T00:02:23Z",
+        "sha256": "73643d7f03c4c1005716a41356ed8681ff1bf28b324068501b072a71f923e474",
+        "sig": "TbYPjsCP859k97LQMyWOBQA6HxkLIuMxoZIHzLBuFeVpn89xMjLU8TGnLE+4tqWh9kXYB+zRvgDGtu4r0BClAA==",
+        "size": 15782175,
         "url": "https://github.com/LJKI-Tech/ljki-releases/releases/download/team-admin-v1.0.0/team-admin-1.0.0.zip",
         "version": "1.0.0"
       }
